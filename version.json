@@ -1,0 +1,60 @@
+{
+  "codigo": 90,
+  "version": "0.90",
+  "notas": [
+    "Las peleas van más fluidas y sin saltos",
+    "Agua y espuma nuevas en la marea del Puerto",
+    "Las bases se rompen en tablas, postes y ruedas",
+    "Los animales congelados se reconocen y cada uno lleva su sombra en el suelo",
+    "Los botones suenan al tocarlos",
+    "Tu partida guarda una copia de seguridad"
+  ],
+  "fecha": "2026-12-26",
+  "tamReal": 215731125,
+  "sha256Real": "e2370805abf8024506079f2e671da1011dcd7a04ca5c93f70d02526e745f6888",
+  "apk": "callejeros-0.54.apk",
+  "tam": 103890565,
+  "sha256": "0521a4c9dc6e832be957d92e49dc060c39a481f1f71200bcb7c5b5f09bf3ff1f",
+  "trozos": [
+    {
+      "archivo": "callejeros-0.90.apk.1",
+      "tam": 50331648
+    },
+    {
+      "archivo": "callejeros-0.90.apk.2",
+      "tam": 50331648
+    },
+    {
+      "archivo": "callejeros-0.90.apk.3",
+      "tam": 50331648
+    },
+    {
+      "archivo": "callejeros-0.90.apk.4",
+      "tam": 50331648
+    },
+    {
+      "archivo": "callejeros-0.90.apk.5",
+      "tam": 14404533
+    }
+  ],
+  "parches": [
+    {
+      "de": 89,
+      "tamDe": 211813341,
+      "archivo": "callejeros-89-90.parche",
+      "tam": 49932287
+    },
+    {
+      "de": 88,
+      "tamDe": 211795929,
+      "archivo": "callejeros-88-90.parche",
+      "tam": 49800056
+    },
+    {
+      "de": 87,
+      "tamDe": 210526177,
+      "archivo": "callejeros-87-90.parche",
+      "tam": 52564178
+    }
+  ]
+}
