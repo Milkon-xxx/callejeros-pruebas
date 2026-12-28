@@ -1,0 +1,57 @@
+{
+  "codigo": 3,
+  "version": "0.3",
+  "notas": [
+    "Pegar a una guarida se nota: se enciende, bota y acaba abierta por delante",
+    "Más suelo entre los animales, y se reparten alrededor de la guarida",
+    "Lo que sueltas se distingue al caer y suena más",
+    "Las cartas que no puedes pagar salen en gris",
+    "La prórroga dice qué hay que hacer para ganar"
+  ],
+  "fecha": "2026-12-28",
+  "tamReal": 275098935,
+  "sha256Real": "4cb31cd1c61f167fe5c390d323e577438956ee2831c45722380cbaecb2b0bcf0",
+  "apk": "callejeros-pelea-nueva.apk",
+  "tam": 275098935,
+  "sha256": "4cb31cd1c61f167fe5c390d323e577438956ee2831c45722380cbaecb2b0bcf0",
+  "trozos": [
+    {
+      "archivo": "callejeros-0.3.apk.1",
+      "tam": 50331648
+    },
+    {
+      "archivo": "callejeros-0.3.apk.2",
+      "tam": 50331648
+    },
+    {
+      "archivo": "callejeros-0.3.apk.3",
+      "tam": 50331648
+    },
+    {
+      "archivo": "callejeros-0.3.apk.4",
+      "tam": 50331648
+    },
+    {
+      "archivo": "callejeros-0.3.apk.5",
+      "tam": 50331648
+    },
+    {
+      "archivo": "callejeros-0.3.apk.6",
+      "tam": 23440695
+    }
+  ],
+  "parches": [
+    {
+      "de": 2,
+      "tamDe": 275091869,
+      "archivo": "callejeros-2-3.parche",
+      "tam": 11039696
+    },
+    {
+      "de": 1,
+      "tamDe": 276799281,
+      "archivo": "callejeros-1-3.parche",
+      "tam": 25777872
+    }
+  ]
+}
