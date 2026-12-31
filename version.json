@@ -1,0 +1,63 @@
+{
+  "codigo": 99,
+  "version": "0.99",
+  "notas": [
+    "Pelea en línea: reta a un amigo con un código",
+    "O busca rival y pelea contra quien esté conectado",
+    "Cada uno con su mazo de ocho, y revancha al acabar",
+    "Si uno se queda sin red, puede volver a la pelea",
+    "Los dos necesitáis esta versión del juego"
+  ],
+  "fecha": "2026-12-31",
+  "tamReal": 281274279,
+  "sha256Real": "a2ad46d95f6df59373bf744fb8cac80fc5ae53ae62406083460cb1c28118b182",
+  "apk": "callejeros-0.54.apk",
+  "tam": 103890565,
+  "sha256": "0521a4c9dc6e832be957d92e49dc060c39a481f1f71200bcb7c5b5f09bf3ff1f",
+  "trozos": [
+    {
+      "archivo": "callejeros-0.99.apk.1",
+      "tam": 50331648
+    },
+    {
+      "archivo": "callejeros-0.99.apk.2",
+      "tam": 50331648
+    },
+    {
+      "archivo": "callejeros-0.99.apk.3",
+      "tam": 50331648
+    },
+    {
+      "archivo": "callejeros-0.99.apk.4",
+      "tam": 50331648
+    },
+    {
+      "archivo": "callejeros-0.99.apk.5",
+      "tam": 50331648
+    },
+    {
+      "archivo": "callejeros-0.99.apk.6",
+      "tam": 29616039
+    }
+  ],
+  "parches": [
+    {
+      "de": 98,
+      "tamDe": 281258171,
+      "archivo": "callejeros-98-99.parche",
+      "tam": 20770646
+    },
+    {
+      "de": 97,
+      "tamDe": 283675735,
+      "archivo": "callejeros-97-99.parche",
+      "tam": 50353372
+    },
+    {
+      "de": 96,
+      "tamDe": 273376061,
+      "archivo": "callejeros-96-99.parche",
+      "tam": 72558275
+    }
+  ]
+}
